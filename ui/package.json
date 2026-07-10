@@ -115,7 +115,7 @@
     "date-fns-tz": "^1.2.2",
     "deepmerge": "^4.0.0",
     "doctoc": "^2.2.0",
-    "dompurify": "^3.0.2",
+    "dompurify": "^3.4.11",
     "ember-auto-import": "2.4.2",
     "ember-basic-dropdown": "6.0.1",
     "ember-cli": "~4.4.0",
@@ -190,7 +190,7 @@
     "qunit-dom": "^2.0.0",
     "sass": "^1.58.3",
     "sass-svg-uri": "^1.0.0",
-    "shell-quote": "^1.6.1",
+    "shell-quote": "^1.8.4",
     "string.prototype.endswith": "^0.2.0",
     "string.prototype.startswith": "^0.2.0",
     "swagger-ui-dist": "^3.36.2",
@@ -240,10 +240,10 @@
   },
   "dependencies": {
     "@hashicorp/design-system-components": "2.3.1",
-    "handlebars": "4.7.7",
+    "handlebars": "4.7.9",
     "highlight.js": "^10.4.1",
     "node-notifier": "^8.0.1",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "packageManager": "yarn@3.5.0"
 }
